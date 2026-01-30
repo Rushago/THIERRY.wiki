@@ -1,7 +1,11 @@
 STUDENT COURSE REGISTRATION SYSTEM
+
 Course: Backend System Design
+
 Class:  L4 SOD C
+
 Names: Rushago Ndayambaje Stacey
+
 TASK 1: SYSTEM REQUIREMENTS ANALYSIS
 Functional Requirements:
 - Register students
@@ -14,8 +18,10 @@ Non-Functional Requirements:
 - Scalability
 System Architecture:
 Client → Server → Database
+
 TASK 2: DATABASE DESIGN
 Tables: Students, Courses, Enrollments
+
 TASK 3: API DESIGN
 Endpoint: Register Student
 Method: POST
@@ -39,6 +45,7 @@ URL: /enrollments
 
 TASK 4: BACKEND IMPLEMENTATION
 Implemented using Node.js, Express, and MySQL. APIs tested using Postman.
+
 TASK 5: DOCUMENTATION
 The backend handles requests, stores data in the database, and returns responses.
 
