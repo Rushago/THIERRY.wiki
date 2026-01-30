@@ -23,12 +23,19 @@ TASK 2: DATABASE DESIGN
 Tables: Students, Courses, Enrollments
 
 TASK 3: API DESIGN
+
 Endpoint: Register Student
+
 Method: POST
+
 URL: /students
+
 Request:
+
 { "full_name": "John Doe", "email": "john@gmail.com", "reg_number": "TVET001" }
+
 Response:
+
 { "message": "Student registered successfully" }
 
 Endpoint: List Students
